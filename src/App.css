@@ -1,38 +1,118 @@
-.App {
-  text-align: center;
+/* Base styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f4f8fb;
+  color: #1a237e;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Layout container */
+.app-layout {
+  min-height: 100vh;
+  background: #f4f8fb;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Header */
+.header {
+  background: #1976d2;
+  color: #fff;
+  padding: 1rem 2rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.08);
 }
 
-.App-header {
-  background-color: #282c34;
+/* Navigation */
+.nav {
+  display: flex;
+  gap: 1.5rem;
+  background: #1565c0;
+  padding: 0.5rem 2rem;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: #90caf9;
+}
+
+/* Main content */
+.main-content {
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 900px;
+  box-shadow: 0 2px 16px rgba(25, 118, 210, 0.07);
+}
+
+/* Buttons */
+.button {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #1565c0;
+}
+
+/* Forms */
+input, select, textarea {
+  border: 1px solid #90caf9;
+  border-radius: 4px;
+  padding: 0.6rem;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+label {
+  font-weight: 500;
+  color: #1976d2;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+/* Center the login form/button and align demo */
+.login-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem; /* space between button and demo */
+  margin-top: 2rem;
+}
+
+.demo-link {
+  color: #1976d2;
+  font-weight: 500;
+  text-decoration: none;
+  margin-left: 1rem;
+  transition: color 0.2s;
+}
+
+.demo-link:hover {
+  color: #1565c0;
+}
+
+/* Login container styles */
+.login-container {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  align-items: center;
+  background: #f4f8fb;
 }

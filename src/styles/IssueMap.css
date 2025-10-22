@@ -1,0 +1,16 @@
+/* src/styles/IssueMap.css */
+.issue-map {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* ensure map canvas respects rounded corners */
+.issue-map .leaflet-container {
+    border-radius: 8px;
+}
+
+/* popup styling */
+.marker-popup .small {
+    color: #6b7280;
+    font-size: 13px;
+}

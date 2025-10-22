@@ -1,0 +1,142 @@
+/* src/styles/HomePage.css */
+
+.home-container {
+  display: flex;
+  gap: 2.5rem;
+  padding: 2.5rem 2rem;
+  background: #f4f8fb;
+  min-height: 100vh;
+}
+
+/* Feed */
+.feed-container {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.feed-title {
+  color: #1976d2;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.feed-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(25, 118, 210, 0.07);
+  padding: 1.5rem 1.5rem 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  border-left: 5px solid #1976d2;
+  transition: box-shadow 0.2s;
+}
+
+.feed-card:hover {
+  box-shadow: 0 4px 24px rgba(25, 118, 210, 0.13);
+}
+
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.meta {
+  color: #5c6bc0;
+  font-size: 0.95rem;
+  margin-top: 0.2rem;
+}
+
+.status {
+  padding: 0.3rem 0.9rem;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  background: #e3f2fd;
+  color: #1976d2;
+  text-transform: capitalize;
+}
+
+.status.pending {
+  background: #fffde7;
+  color: #fbc02d;
+}
+
+.status.inprogress {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.status.resolved {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.feed-body {
+  color: #263238;
+  font-size: 1.08rem;
+  margin: 0.5rem 0 0.2rem 0;
+}
+
+.feed-footer {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.btn-action {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 1.1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btn-action:hover {
+  background: #1565c0;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(25, 118, 210, 0.07);
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  color: #1976d2;
+  font-size: 1.2rem;
+  margin-bottom: 0.7rem;
+  font-weight: 600;
+}
+
+.sidebar-item {
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e3eafc;
+}
+
+.sidebar-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
